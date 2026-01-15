@@ -1,0 +1,12 @@
+{
+  "name": "electron-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electronmon ."
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electronmon": "^2.0.4"
+  }
+}
