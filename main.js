@@ -8,9 +8,10 @@ function createWindow() {
     height: 452,
     resizable: false,
     frame: false,
+    fullscreenable: false,
     webPreferences: {
       nodeIntegration: true,
-      contextIsolation: false,
+      contextIsolation: true,
       
     },
   });
