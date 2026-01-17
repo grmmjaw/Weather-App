@@ -16,6 +16,11 @@
   align-items: flex-start;   /* vertical alignment */
   gap: 20px;             /* space between box1 and temp */
 }
+#flexContainerB{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
 #leftColumn{
   display: flex;
   flex-direction: column;
@@ -39,7 +44,7 @@
 }
 #box2 {
     background-color: #393433;
-  padding: 30px;
+  padding: 28px;
   
   padding-bottom: 50px ;
   border-radius: 23px;
@@ -51,6 +56,16 @@
   border-radius: 23px;
 }
 
+#forecast {
+  display:flex;
+  flex-direction: row;
+  justify-self: center;
+ padding: 60px 190px; 
+ margin-top: 23px;
+ background-color:#393433;
+ border-radius: 23px;
+
+}
 html, body {
   margin: 0;
   padding: 0;
