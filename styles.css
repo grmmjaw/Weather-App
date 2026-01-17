@@ -13,8 +13,8 @@
 }
 #flexContainer {
   display: flex;
-  align-items: flex-start;   /* vertical alignment */
-  gap: 20px;             /* space between box1 and temp */
+  align-items: flex-start;  
+  gap: 20px;             
 }
 #flexContainerB{
   display: flex;
@@ -27,22 +27,29 @@
   gap: 30px  
 }
 
-#box1 {
+.box1 {
   display: flex;
   background-color: #393433;
   padding: 30px;
   border-radius: 23px;
 }
 
-#enterCity{
+.enterCity{
   display: flex;
  padding: 5px;
   background-color: #181716;
   color: #838383;
   border-radius: 23px;
+  border: none;
 
 }
-#box2 {
+#submitBtn{
+  background-color:#838383;
+  border: none;
+  margin-left: 3px;
+  border-radius: 5px;
+}
+.box2 {
     background-color: #393433;
   padding: 28px;
   
@@ -50,13 +57,13 @@
   border-radius: 23px;
 
 }
-#temp {
+.temp {
   padding: 90px 60px;    /* not 90px */
   background-color: #393433;
   border-radius: 23px;
 }
 
-#forecast {
+.forecast {
   display:flex;
   flex-direction: row;
   justify-self: center;

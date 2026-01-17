@@ -18,7 +18,6 @@ function createWindow() {
 
   mainWindow.loadFile("index.html");
 
-  // OPTIONAL but useful while learning
 }
 
 app.whenReady().then(createWindow);
