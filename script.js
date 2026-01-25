@@ -41,29 +41,30 @@ console.log(data)
 const {name: city, 
         main: {temp, humidity}, 
             weather: [{description, id}]} = data;
-          title.textContent = ""
-          title.style.display = "flex"
-           
-        
+          title.textContent = "";
+          title.style.display = "flex";
+           temp2.textContent = "";
+        temp2.style.display = "flex";
 
-           box2.textContent = ""
-           box2.style.display = "flex"
+           box2.textContent = "";
+           box2.style.display = "flex";
      
            const cityDisplay = document.createElement("p");
            const tempDisplay = document.createElement("p");
             const humidityDisplay = document.createElement("p");
          
                  
-             tempDisplay.textContent = temp;
+             tempDisplay.textContent = `${Math.floor(temp - 273.15)}°`; //To convert Kelvin (K) to Celsius (°C), subtract 273.15 from the Kelvin temperature
              cityDisplay.textContent = city;
-            humidityDisplay.textContent = humidity;
+            humidityDisplay.textContent = `${humidity}%`;
           
-            temp2.appendChild(tempDisplay)
+            temp2.appendChild(tempDisplay);
           box2.appendChild(humidityDisplay);
-           title.appendChild(cityDisplay)
+           title.appendChild(cityDisplay);
             
-           
-           title.classList.add("title")
+            temp2.classList.add("temp2");
+             box1.classList.add("box1");
+           title.classList.add("title");
 };
 
 function getWeatherIcon(weatherId){
